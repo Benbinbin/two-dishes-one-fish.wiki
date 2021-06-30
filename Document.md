@@ -23,3 +23,18 @@
     ```
 
 ## Project Structure
+Once finish the above steps you can see a project structure as follow:
+
+* :file_folder: `two-dishes-one-fish`: the project root folder (you can rename it), containing configuration files, and a folder :file_folder: `docs`
+* :file_folder: `docs`: the Markdown files in this folder (with the file extension `.md`) are automatically compiled into HTML files, as shown the folders :file_folder: `folder1` and :file_folder: `folder2` marked in the picture, which hold sample articles
+* :file_folder: `.vuepress`: this folder is in :file_folder: `docs`, but instead of holding writing articles, it holds VuePress related configuration files
+* :file_folder: `public`: This folder is in :file_folder: `.vuepress` and is used to store some static resources
+  * the `avatar.png` image is used in the navbar and footer 
+  * `favicon.ico` is used in the browser tab bar 
+  * background images for each card on the home page are stored in a subfolder :file_folder: `images/home`
+  * the images for some of the article cards on the blog posts navigation page are stored in the subfolder :file_folder: `images/covers`.
+  * icons which are used in the website (e.g. some social media icons at page footer) are stored in the subfolder :file_folder: `images/icons
+
+![project structure](https://user-images.githubusercontent.com/40909550/123944968-3f199c00-d9d0-11eb-8ed1-cd78de80883d.png)
+
+
