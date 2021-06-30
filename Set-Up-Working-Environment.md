@@ -1,7 +1,7 @@
 ## 1. install writing software and development software
   * [Git](https://git-scm.com/downloads): version control software
   * [node.js](https://nodejs.org/zh-cn/download/): development dependencies
-    :bulb: recommend to use [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) to install and manage node.js, which is the node.js version manager. On macOS and Linux systems [install using the command line](https://github.com/nvm-sh/nvm#install--update-script); for Windows systems you can install [nvm-windows](https://) github.com/coreybutler/nvm-windows#installation--upgrades).
+    :bulb: recommend to use [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) to install and manage node.js, which is the node.js version manager. On macOS and Linux systems [install using the command line](https://github.com/nvm-sh/nvm#install--update-script); for Windows systems you can install [nvm-windows](https://github.com/coreybutler/nvm-windows#installation--upgrades).
   * [Typora](https://typora.io/): an open source Markdown editor for writing
   * [VS Code](https://code.visualstudio.com/Download): A code editor from Microsoft for development
 
