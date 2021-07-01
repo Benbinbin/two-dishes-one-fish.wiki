@@ -1,6 +1,8 @@
 ![Two Dishes One Fish Logo](https://user-images.githubusercontent.com/40909550/123944690-f530b600-d9cf-11eb-83ca-fe3ac3b14244.png)
 
-two-dishes-one-fish is a VuePress-next template to build a static website as blog and knowledge management system.
+"Two dishes one fish" is a smart cuisine using different part of one fish to make two delicious dishes, inspired by it I want to build web site as a blog and a knowledge management system, with the same Markdown files system.
+
+I choose VuePress as the generator to compile the Markdown files to HTML files and deploy the static site to Github Page.
 
 VuePress is so easy to use by the out-of-the-box default theme just [setting some configurations](https://v2.vuepress.vuejs.org/reference/default-theme/config.html). My major work is to optimise the experience of browser the website and post:
 
