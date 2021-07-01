@@ -2,11 +2,11 @@ in order to host projects using Github and to display the generated pages using 
 
 1. follow the instructions below to create a repository on Github
 
-  ![create new github repo](https://user-images.githubusercontent.com/40909550/123944992-4345b980-d9d0-11eb-88c7-75db162c2f72.png)
+  ![create new github repo](https://user-images.githubusercontent.com/40909550/124071664-4b563580-da72-11eb-9c0e-ca6d26f0a997.png)
 
 2. add a remote repository to a local project. When you create a repository on Github, the page will jump to the repository's home page, where the code under `...or push an existing repository from the command line` is the command to connect your local repository to that Github repository.
 
-  ![add remote repo](https://user-images.githubusercontent.com/40909550/123944983-42148c80-d9d0-11eb-9fcd-473dbaa6db8b.png)
+  ![add remote repo](https://user-images.githubusercontent.com/40909550/124071660-485b4500-da72-11eb-904d-52f7384ab744.png)
 
   * open your local project folder using the VS Code editor :file_folder: `two-dishes-one-fish`
   * click (menu bar) `View(V)` -> `Terminal` to open the terminal (or use the shortcut <code>Ctrl+`</code>)
