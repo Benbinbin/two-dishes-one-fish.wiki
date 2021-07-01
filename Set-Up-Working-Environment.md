@@ -11,7 +11,7 @@
     git clone https://github.com/Benbinbin/two-dishes-one-fish.git
     ```
   * method 2: download ZIP package from the [Github repository](https://github.com/Benbinbin/two-dishes-one-fish)
-    ![download ZIP package from Github repository](https://user-images.githubusercontent.com/40909550/123944994-43de5000-d9d0-11eb-8ab3-469cdffdb9e6.png)
+    ![download ZIP package from Github repository](https://user-images.githubusercontent.com/40909550/124071666-4beecc00-da72-11eb-94c1-7deb2ca607d0.png)
 
 ## 3. install VuePress dependencies
   * open the project folder :file_folder: `two-dishes-one-fish` using VS Code Editor
