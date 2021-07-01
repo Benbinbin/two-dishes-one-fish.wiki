@@ -16,4 +16,5 @@
   4. [写作创作](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E5%86%99%E4%BD%9C%E5%88%9B%E4%BD%9C)
   5. [开发与预览（可选）](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E5%BC%80%E5%8F%91%E4%B8%8E%E9%A2%84%E8%A7%88%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89)
   6. [版本控管](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E7%89%88%E6%9C%AC%E6%8E%A7%E7%AE%A1)
-  7. [部署网页](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E9%83%A8%E7%BD%B2%E7%BD%91%E9%A1%B5)
+  7. [与远程仓库同步](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E4%B8%8E%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93%E5%90%8C%E6%AD%A5)
+  8. [部署网页](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E9%83%A8%E7%BD%B2%E7%BD%91%E9%A1%B5)
