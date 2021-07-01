@@ -1,1 +1,1 @@
-[Back Home](https://github.com/Benbinbin/two-dishes-one-fish/wiki)
+[Back Home](https://github.com/Benbinbin/two-dishes-one-fish/wiki) | [Back Top](#)
