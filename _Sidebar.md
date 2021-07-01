@@ -1,3 +1,4 @@
+# [Home](https://github.com/Benbinbin/two-dishes-one-fish/wiki)
 ##  [Documentation](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Documentation)
   1. [Set Up Working Environment](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Set-Up-Working-Environment)
   2. [Project Structure](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Project-Structure)
