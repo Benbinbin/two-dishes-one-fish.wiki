@@ -9,3 +9,11 @@
   7. [Sync With Remote Repositories](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Sync-With-Remote-Repositories)
   8. [Deploy Site](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Deploy-Site)
 
+## [使用说明](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+  1. [搭建本地工作环境](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E6%90%AD%E5%BB%BA%E6%9C%AC%E5%9C%B0%E5%B7%A5%E4%BD%9C%E7%8E%AF%E5%A2%83)
+  2. [项目结构](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84)
+  3. [参数设置](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E5%8F%82%E6%95%B0%E8%AE%BE%E7%BD%AE)
+  4. [写作创作](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E5%86%99%E4%BD%9C%E5%88%9B%E4%BD%9C)
+  5. [开发与预览（可选）](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E5%BC%80%E5%8F%91%E4%B8%8E%E9%A2%84%E8%A7%88%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89)
+  6. [版本控管](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E7%89%88%E6%9C%AC%E6%8E%A7%E7%AE%A1)
+  7. [部署网页](https://github.com/Benbinbin/two-dishes-one-fish/wiki/%E9%83%A8%E7%BD%B2%E7%BD%91%E9%A1%B5)
