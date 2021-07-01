@@ -8,7 +8,7 @@ Simply go to the Github Pages settings page of your repository and specify the d
 
 :bulb: after specifying the site data source for the first time, you may have to wait a short time for the `This is the Github Page` box (in the above picture) to turn green before the page is successfully viewed.
 
-:bulb: each time you [sync your local project code to a Github remote repository] (https://github.com/Benbinbin/two-dishes-one-fish/wiki/Sync-With-Remote-Repositories), you will have to wait for Github Action to execute the deployment script before you can view the new pages, which can be viewed in the `Actions` tab of the repository home page. If the deployment is successful but the pages don't change, you can press `Shift + Ctrl + R` or `Shift + F5` to clear the site cache and force to refresh.
+:bulb: each time you [sync your local project code to a Github remote repository](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Sync-With-Remote-Repositories), you will have to wait for Github Action to execute the deployment script before you can view the new pages, which can be viewed in the `Actions` tab of the repository home page. If the deployment is successful but the pages don't change, you can press `Shift + Ctrl + R` or `Shift + F5` to clear the site cache and force to refresh.
 
 ![Github Action](https://user-images.githubusercontent.com/40909550/124071667-4beecc00-da72-11eb-86e7-f0a2f85fad53.png)
 
