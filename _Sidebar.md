@@ -9,5 +9,4 @@
   6. [Version Control](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Version-Control)
   7. [Sync With Remote Repositories](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Sync-With-Remote-Repositories)
   8. [Deploy Site](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Deploy-Site)
-
 </details>
