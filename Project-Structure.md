@@ -10,7 +10,7 @@ Once finish the [above steps](https://github.com/Benbinbin/two-dishes-one-fish/w
   * the images for some of the article cards on the blog posts navigation page are stored in the subfolder :file_folder: `images/covers`.
   * icons which are used in the website (e.g. some social media icons at page footer) are stored in the subfolder :file_folder: `images/icons
 
-![project structure](https://user-images.githubusercontent.com/40909550/123944968-3f199c00-d9d0-11eb-8ed1-cd78de80883d.png)
+![project structure](https://user-images.githubusercontent.com/40909550/124071684-4f825300-da72-11eb-8e2b-413913157954.png)
 
 generally you just need to modify the document :page_facing_up: `config.js` once, and then writing article by creating Markdown files daily in the folder :file_folder: `docs`:
 
