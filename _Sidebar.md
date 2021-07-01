@@ -1,6 +1,4 @@
-<details>
-  <summary>[Documentation](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Documentation)</summary>
-
+# [Documentation](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Documentation)
   1. [Set Up Working Environment](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Set-Up-Working-Environment)
   2. [Project Structure](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Project-Structure)
   3. [Parameter Setting](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Parameter-Setting)
@@ -9,4 +7,4 @@
   6. [Version Control](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Version-Control)
   7. [Sync With Remote Repositories](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Sync-With-Remote-Repositories)
   8. [Deploy Site](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Deploy-Site)
-</details>
+
