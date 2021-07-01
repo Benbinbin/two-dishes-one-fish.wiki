@@ -50,3 +50,6 @@ tags:
 some markdown content
 ```
 
+:bulb: in addition to set the fields mentioned above, the VuePress default theme also supports setting other Frontmatter fields, as described in the [official documentation](https://vuepress2.netlify.app/zh/reference/frontmatter.html#lang).
+
+:warning: due to the higher priority of the fields set by Frontmatter, when the fields in Frontmatter (for the current post) match the fields in the VuePress configuration file :page_facing_up: `config.js` (for the whole page), the Frontmatter fields values will override the corresponding field values in `config.js` for the current article.
