@@ -4,3 +4,5 @@ Welcome to the two-dishes-one-fish wiki!
 two-dishes-one-fish is a VuePress-next template to build a static website as blog and knowledge management system.
 
 you can refer to the following steps to set up the website:
+
+1. [Set Up Working Environment](https://github.com/Benbinbin/two-dishes-one-fish/wiki/Set-Up-Working-Environment)
