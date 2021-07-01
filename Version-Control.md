@@ -2,8 +2,8 @@ once you have finished writing and saved your Markdown file (it is recommended t
 
 open the local project folder :file_folder: `two-dishes-one-fish` (you maybe change the folder name, just open the root folder of the project) using the VS Code Editor, click the `Source Code Manager` button on the left hand side of the editor and follow the instructions below to save the current state of the project.
 
-![git commit](https://user-images.githubusercontent.com/40909550/123945004-45a81380-d9d0-11eb-8dcc-35c059819560.png)
+![git commit](https://user-images.githubusercontent.com/40909550/124071663-4abd9f00-da72-11eb-98ce-bd9f5c5e378d.png)
 
 :bulb: if the project files was obtained by downloading the ZIP file from the [Github repository](https://github.com/Benbinbin/two-dishes-one-fish), then the project may not have been initialised for version control, and this can be done by following the instructions in the picture. just clicking the `Initialise repository` button to initialise the project, and then you can track changes of the project status.
 
-![git init](https://user-images.githubusercontent.com/40909550/123945006-4640aa00-d9d0-11eb-80a1-4d11b98bc488.png)
+![git init](https://user-images.githubusercontent.com/40909550/124071673-4d1ff900-da72-11eb-9819-624eb58843cd.png)
