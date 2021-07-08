@@ -1,4 +1,4 @@
-![Two Dishes One Fish Logo](https://user-images.githubusercontent.com/40909550/123944690-f530b600-d9cf-11eb-83ca-fe3ac3b14244.png)
+![Two Dishes One Fish Logo](https://user-images.githubusercontent.com/40909550/124924877-79b5b100-e02e-11eb-9c4a-6c6eb1eccb19.png)
 
 Welcome to the **two dishes one fish** wiki!
 
