@@ -1,8 +1,8 @@
-![Two Dishes One Fish Logo](https://user-images.githubusercontent.com/40909550/123944690-f530b600-d9cf-11eb-83ca-fe3ac3b14244.png)
+[![Two Dishes One Fish Demo](https://user-images.githubusercontent.com/40909550/124924877-79b5b100-e02e-11eb-9c4a-6c6eb1eccb19.png)](https://www.youtube.com/embed/cTJmWhbQ9Qg)
+*click the image to watch a video [demo](https://youtu.be/cTJmWhbQ9Qg)*
 
 *"Two dishes one fish"* is a smart cuisine using different part of one fish to make two delicious dishes, inspired by it I want to build web site as a blog and a knowledge management system, with the same Markdown files system.
 
-[![Two Dishes One Fish Demo](https://user-images.githubusercontent.com/40909550/124924877-79b5b100-e02e-11eb-9c4a-6c6eb1eccb19.png)](https://www.youtube.com/embed/cTJmWhbQ9Qg)
 
 I choose VuePress as the generator to compile the Markdown files to HTML files and deploy the static site to Github Page.
 
