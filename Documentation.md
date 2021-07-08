@@ -2,6 +2,8 @@
 
 *"Two dishes one fish"* is a smart cuisine using different part of one fish to make two delicious dishes, inspired by it I want to build web site as a blog and a knowledge management system, with the same Markdown files system.
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cTJmWhbQ9Qg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 I choose VuePress as the generator to compile the Markdown files to HTML files and deploy the static site to Github Page.
 
 VuePress is so easy to use by the out-of-the-box default theme just [setting some configurations](https://v2.vuepress.vuejs.org/reference/default-theme/config.html). My major work is to optimise the experience of browser the website and post:
