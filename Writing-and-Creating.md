@@ -7,7 +7,7 @@ the following picture is a sample article with a Markdown document listing commo
 
 :bulb: it also support [katex mathematical formulas](https://katex.org/docs/supported.html)
 
-![markdown-post](https://user-images.githubusercontent.com/40909550/124071677-4e512600-da72-11eb-9abc-185b1d8c60a2.png)
+![markdown-post](https://user-images.githubusercontent.com/40909550/125154629-797ff780-e18d-11eb-8f8e-31a382e1ed9d.png)
 
 :bulb: If add a local images to your article, it is recommended that you create a folder :file_folder: `images` in the same level as the current Markdown file to hold the image files, and then you can insert the image in that Markdown file by insert the relative path. For example, to insert an image `img1.png` into a Markdown file by typing the following script
 
