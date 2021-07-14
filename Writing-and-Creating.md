@@ -23,17 +23,19 @@ the following code insert a Youtube [video](https://www.youtube.com/watch?v=Y50_
 <iframe
   style="width: 100%; aspect-ratio: 16/9;"
   src="https://www.youtube.com/embed/Y50_RSWpWkA?start=3403&end=3441&modestbranding=1&rel=0"
-  allowfullscreen>
+  allowfullscreen
+  loading="lazy">
 </iframe>
 ```
 
-you can refer to the [documentation](https://developers.google.com/youtube/player_parameters) about YouTube embedded payers and pPlayer parameters
+you can refer to the [documentation](https://developers.google.com/youtube/player_parameters) about YouTube embedded players and player parameters
 
 * `start` parameter set the seconds when the player should start playing the video
 * `end` parameter set the seconds when the player should stop playing the video
 * `modestbranding` set parameter value to 1 to prevent the YouTube logo from displaying in the control bar
 * `rel` set parameter value to 0, when stop playing the video the it will show the related videos from the same channel
 * `allowfullscreen` parameter allow full screen mode to play the video
+* `loading` set option value to `lazy` to [load the video resource when it need](https://en.wikipedia.org/wiki/Lazy_loading)
 
 ## Frontmatter
 in addition to add content in the body of the Markdown file, some additional information can be added to the top of the file, called [YAML Frontmatter](https://yaml.org/), which is passed as a parameter to the VuePress control engine and control the compilor to compile the corresponding page.
